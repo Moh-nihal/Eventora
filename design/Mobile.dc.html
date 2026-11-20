@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eventora — Home on mobile</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Jost:ital,wght@0,300..600;1,300..500&amp;display=swap">
+<style>
+body { margin: 0; }
+h1, h2 { font-optical-sizing: none; }
+a { color: #8A6428; }
+a:hover { color: #6B4C1C; }
+.ev-mhero { background-image: url(./assets/9c85eeca1120614987b67dc37f0e41eb.jpg); background-size: cover; background-position: 52% 44%; }
+</style>
+</helmet>
+
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; box-sizing: border-box; background: #FBF8F3; color: #241D16; font-family: 'Jost', 'Futura', system-ui, sans-serif; font-weight: 400; display: flex; flex-direction: column;">
+
+  <!-- app bar -->
+  <header style="flex-shrink: 0; height: 66px; box-sizing: border-box; padding: 0 18px; background: #FBF8F3; border-bottom: 1px solid #E8DCC7; display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="Main.dc.html" aria-label="Eventora home" style="display: block;"><img src="./assets/40fc53180101598bcbc4c2cebd681680.png" alt="Eventora" style="height: 38px; width: auto; display: block;"></a>
+    <button type="button" aria-label="Open menu" style="background: none; border: 0; padding: 10px; margin: -10px; cursor: pointer; display: flex; align-items: center;">
+      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="#241D16" stroke-width="1.4" aria-hidden="true"><path d="M0 1h22M0 7h22M0 13h22"></path></svg>
+    </button>
+  </header>
+
+  <!-- hero -->
+  <section class="ev-mhero" style="position: relative; flex-shrink: 0; height: 428px; background-color: #191410; display: flex; align-items: flex-end;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,14,10,0.55) 0%, rgba(18,14,10,0.83) 52%, rgba(18,14,10,0.96) 100%);"></div>
+    <div style="position: relative; width: 100%; box-sizing: border-box; padding: 0 20px 26px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span style="display: block; width: 28px; height: 1px; background: #D3AE63;"></span>
+        <span style="color: #DEC58C; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;">Calicut, Kerala</span>
+      </div>
+      <h1 style="margin: 0; font-family: 'Bodoni Moda', Didot, 'Bodoni MT', Georgia, serif; font-weight: 600; font-size: 40px; line-height: 1.04; color: #FCF7EE;">Your vision,<br>our perfection.</h1>
+      <p style="margin: 0; font-size: 15.5px; line-height: 1.62; color: rgba(252,247,238,0.93);">Weddings, engagements and every celebration in between — planned end to end.</p>
+      <a href="Contact.dc.html" style="margin-top: 4px; background: #D3AE63; color: #1A140C; text-decoration: none; padding: 14px 26px; font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;">Start planning</a>
+    </div>
+  </section>
+
+  <!-- occasions scroller -->
+  <section style="flex-shrink: 0; padding: 22px 0 18px; background: #FBF8F3;">
+    <div style="padding: 0 20px 12px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px;">
+      <h2 style="margin: 0; font-family: 'Bodoni Moda', Didot, 'Bodoni MT', Georgia, serif; font-weight: 600; font-size: 23px; color: #241D16;">What we create</h2>
+      <a href="Main.dc.html#occasions" style="color: {{accent}}; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;">All six</a>
+    </div>
+    <div style="display: flex; gap: 12px; overflow-x: auto; padding: 0 20px 6px;">
+      <a href="Weddings.dc.html" style="flex: 0 0 150px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 9px;">
+        <img src="./assets/3ca4f0f3449787410b91e08215ea83ba.jpg" alt="Floral wedding mandapam" style="width: 150px; height: 112px; object-fit: cover; display: block;">
+        <span style="font-family: 'Bodoni Moda', Didot, 'Bodoni MT', Georgia, serif; font-weight: 600; font-size: 18px;">Wedding</span>
+      </a>
+      <a href="Weddings.dc.html" style="flex: 0 0 150px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 9px;">
+        <img src="./assets/1bb04ff506a4279b8725bfd4fc5786e0.jpg" alt="White floral engagement arch" style="width: 150px; height: 112px; object-fit: cover; display: block;">
+        <span style="font-family: 'Bodoni Moda', Didot, 'Bodoni MT', Georgia, serif; font-weight: 600; font-size: 18px;">Engagement</span>
+      </a>
+      <a href="Celebrations.dc.html#birthdays" style="flex: 0 0 150px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 9px;">
+        <img src="./assets/fae7756b5c5d4ef1c08ddd569eec2d3f.jpg" alt="Balloon arch for a first birthday" style="width: 150px; height: 112px; object-fit: cover; display: block;">
+        <span style="font-family: 'Bodoni Moda', Didot, 'Bodoni MT', Georgia, serif; font-weight: 600; font-size: 18px;">Birthday</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- direct line strip -->
+  <section style="flex: 1 1 auto; min-height: 0; background: #F6EBE6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: center; gap: 6px;">
+    <span style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-style: italic; font-size: 16px; color: #241D16;">You are in direct touch with the professionals.</span>
+    <span style="font-size: 13.5px; line-height: 1.55; color: #5A4C3F;">No middlemen. You speak to the planner who runs your day.</span>
+  </section>
+
+  <!-- bottom call bar -->
+  <div style="flex-shrink: 0; height: 74px; box-sizing: border-box; background: #191410; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; gap: 14px;">
+    <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+      <span style="color: #D3AE63; font-size: 10px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;">Call or WhatsApp</span>
+      <a href="tel:+917012744244" style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-size: 21px; color: #FCF7EE; text-decoration: none; font-variant-numeric: tabular-nums;">7012 744 244</a>
+    </div>
+    <a href="Contact.dc.html" style="flex-shrink: 0; background: #D3AE63; color: #1A140C; text-decoration: none; padding: 13px 20px; font-size: 11px; font-weight: 500; letter-spacing: 0.13em; text-transform: uppercase;">Enquire</a>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#8A6428","options":["#8A6428","#8C6239","#7C6A3A","#8A5B4E"],"section":"Theme"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#8A6428' };
+  }
+}
+</script>
+</body>
+</html>

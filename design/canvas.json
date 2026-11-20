@@ -1,0 +1,93 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1400,
+      "h": 4700,
+      "title": "Home",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Weddings.dc.html",
+      "x": 1480,
+      "y": 0,
+      "w": 1400,
+      "h": 3500,
+      "title": "Weddings & Engagements",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Celebrations.dc.html",
+      "x": 2960,
+      "y": 0,
+      "w": 1400,
+      "h": 3900,
+      "title": "Celebrations",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Contact.dc.html",
+      "x": 4440,
+      "y": 0,
+      "w": 1400,
+      "h": 2400,
+      "title": "Contact",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Mobile.dc.html",
+      "x": 0,
+      "y": 4820,
+      "w": 390,
+      "h": 844,
+      "title": "Home — mobile",
+      "radius": 28
+    },
+    {
+      "file": "Brand.dc.html",
+      "x": 470,
+      "y": 4820,
+      "w": 1200,
+      "h": 980,
+      "title": "Brand & UI kit"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "t1",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 5840,
+      "text": "Eventora — website design",
+      "kind": "title1"
+    },
+    {
+      "id": "t2",
+      "x": 0,
+      "y": 4530,
+      "w": 240,
+      "maxW": 1670,
+      "text": "Mobile & brand",
+      "kind": "title1"
+    },
+    {
+      "id": "n1",
+      "x": 5920,
+      "y": 0,
+      "w": 360,
+      "text": "Direction: ivory ground, warm ink, antique gold hairlines. Display face Bodoni Moda, body Jost. All copy and photography come from the Eventora brochure.\n\nStill to supply: Instagram / Facebook / WhatsApp handles, a real enquiry form endpoint, and higher-resolution photography — the images here are lifted from the PDF.",
+      "fill": "orange"
+    }
+  ],
+  "launch": {
+    "view": "focused",
+    "file": "Main.dc.html"
+  }
+}

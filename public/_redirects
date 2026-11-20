@@ -1,0 +1,2 @@
+# Netlify: send every path to the app so client-side routes work on reload.
+/*  /index.html  200
