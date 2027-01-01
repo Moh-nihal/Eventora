@@ -3,6 +3,7 @@ import usePageMeta from '../hooks/usePageMeta.js';
 import Hero from '../components/Hero.jsx';
 import SectionHead from '../components/SectionHead.jsx';
 import RuledList from '../components/RuledList.jsx';
+import Address from '../components/Address.jsx';
 import { site } from '../data/site.js';
 import { occasions } from '../data/occasions.js';
 import { capabilities } from '../data/services.js';
@@ -185,13 +186,7 @@ export default function Home() {
             </div>
             <div className="detail">
               <span className="detail__label">Office</span>
-              <address style={{ fontStyle: 'normal', fontSize: 16, lineHeight: 1.6, color: '#3b3127' }}>
-                {site.address.lines.map((line) => (
-                  <span key={line} style={{ display: 'block' }}>
-                    {line}
-                  </span>
-                ))}
-              </address>
+              <Address />
             </div>
             <div className="detail">
               <span className="detail__label">Follow</span>

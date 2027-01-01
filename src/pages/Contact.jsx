@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import usePageMeta from '../hooks/usePageMeta.js';
 import RuledList from '../components/RuledList.jsx';
+import Address from '../components/Address.jsx';
 import { site } from '../data/site.js';
 import { enquirySteps } from '../data/services.js';
 import catering from '../assets/images/catering.jpg';
@@ -41,18 +42,16 @@ function validate(values) {
 }
 
 function composeMessage(v) {
-  return [
+  const details = [
     `Enquiry from ${v.name.trim()}`,
     `Occasion: ${v.occasion}`,
     v.date && `Date: ${v.date}`,
     v.guests && `Guests: ${v.guests}`,
     v.venue && `Venue: ${v.venue.trim()}`,
     `Phone: ${v.phone.trim()}`,
-    '',
-    v.message.trim(),
-  ]
-    .filter(Boolean)
-    .join('\n');
+  ].filter(Boolean);
+
+  return `${details.join('\n')}\n\n${v.message.trim()}`;
 }
 
 export default function Contact() {
@@ -260,14 +259,9 @@ export default function Contact() {
 
             <div className="detail">
               <span className="detail__label">Office</span>
-              <address style={{ fontStyle: 'normal', fontSize: 16, lineHeight: 1.62, color: '#3b3127' }}>
-                {site.address.lines.map((line) => (
-                  <span key={line} style={{ display: 'block' }}>
-                    {line}
-                  </span>
-                ))}
-                <span style={{ display: 'block' }}>Kerala, India</span>
-              </address>
+              <Address>
+                <span>Kerala, India</span>
+              </Address>
             </div>
 
             <div className="detail">
@@ -279,9 +273,6 @@ export default function Contact() {
                   </a>
                 ))}
               </div>
-              <p className="body--sm" style={{ fontSize: 13.5 }}>
-                Instagram and Facebook handles to be supplied.
-              </p>
             </div>
 
             <img

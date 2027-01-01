@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import Address from './Address.jsx';
 import { site } from '../data/site.js';
 
 const OCCASION_LINKS = [
@@ -50,13 +51,7 @@ export default function Footer() {
           <a href={site.phoneHref} className="tnum">
             {site.phoneDisplay}
           </a>
-          <address style={{ fontStyle: 'normal', fontSize: 15, lineHeight: 1.6 }}>
-            {site.address.lines.map((line) => (
-              <span key={line} style={{ display: 'block' }}>
-                {line}
-              </span>
-            ))}
-          </address>
+          <Address className="address--footer" />
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 18px', marginTop: 4 }}>
             {site.social.map((item) => (
               <a key={item.label} href={item.href} style={{ fontSize: 14 }}>

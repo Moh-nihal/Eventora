@@ -1,13 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
+import { navLinks } from '../data/site.js';
 import logo from '../assets/images/logo.png';
-
-const LINKS = [
-  { label: 'Weddings', to: '/weddings' },
-  { label: 'Celebrations', to: '/celebrations' },
-  { label: 'What we do', to: '/#capabilities', hash: true },
-  { label: 'Contact', to: '/contact' },
-];
 
 function MenuIcon() {
   return (
@@ -56,7 +50,7 @@ export default function Header() {
           </Link>
 
           <nav className="nav" aria-label="Primary">
-            {LINKS.map((link) =>
+            {navLinks.map((link) =>
               link.hash ? (
                 <Link key={link.label} to={link.to} className="nav__link">
                   {link.label}
@@ -111,7 +105,7 @@ export default function Header() {
             </div>
 
             <nav className="drawer__links" aria-label="Primary">
-              {LINKS.map((link) => (
+              {navLinks.map((link) => (
                 <Link key={link.label} to={link.to}>
                   {link.label}
                 </Link>
